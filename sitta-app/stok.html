@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">SITTA UT</div>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+          <li><a href="tracking.html">Tracking Pengiriman</a></li>
+          <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn" id="dropLaporan"
+              >Laporan ▾</a
+            >
+            <div class="dropdown-content" id="myDropdown">
+              <a href="#">Monitoring Progress DO Bahan Ajar</a>
+              <a href="#">Rekap Bahan Ajar</a>
+            </div>
+          </li>
+          <li><a href="#">Histori Transaksi</a></li>
+          <li>
+            <a href="#" id="btnLogout" style="color: #ffcc00 !important"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="stok-container">
+        <h2>Informasi Stok Bahan Ajar</h2>
+
+        <!-- Tombol untuk membuka/menutup form -->
+        <button id="toggleFormBtn" class="btn-toggle">
+          <span id="toggleIcon">+</span> Tambah Data Bahan Ajar
+        </button>
+
+        <!-- Bungkus form dengan div collapsible -->
+        <div id="collapsibleForm" class="form-collapse">
+          <div class="add-data-wrapper">
+            <div class="add-stok-form">
+              <div class="form-group">
+                <label>Kode Lokasi</label>
+                <input type="text" id="inLokasi" placeholder="Contoh: 0TMP01" />
+              </div>
+              <div class="form-group">
+                <label>Kode Barang</label>
+                <input type="text" id="inKode" placeholder="Contoh: ASIP4301" />
+              </div>
+              <div class="form-group">
+                <label>Nama Barang</label>
+                <input type="text" id="inNama" placeholder="Nama Buku" />
+              </div>
+              <div class="form-group">
+                <label>Jenis</label>
+                <select id="inJenis">
+                  <option value="BMP">BMP</option>
+                  <option value="Non-BMP">Non-BMP</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Edisi</label>
+                <input type="number" id="inEdisi" placeholder="1" />
+              </div>
+              <div class="form-group">
+                <label>Jumlah Stok</label>
+                <input type="number" id="inStok" placeholder="0" />
+              </div>
+              <div class="form-group full-width">
+                <label>Upload Cover</label>
+                <input type="file" id="inCover" accept="image/*" />
+              </div>
+              <div class="form-group full-width">
+                <button id="btnTambahStok" class="btn-block">
+                  Tambah Baris
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabel Informasi Stok -->
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>Cover</th>
+                <th>Kode Lokasi</th>
+                <th>Kode Barang</th>
+                <th>Nama Barang</th>
+                <th>Jenis</th>
+                <th>Edisi</th>
+                <th>Stok</th>
+              </tr>
+            </thead>
+            <tbody id="bodyTabelStok">
+              <!-- Data dari data.js akan muncul di sini -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modalBody">
+          <!-- Pesan akan muncul di sini secara dinamis -->
+        </div>
+        <div style="margin-top: 20px; text-align: right">
+          <button
+            class="btn-block"
+            id="modalOkBtn"
+            style="width: auto; padding: 8px 25px"
+          >
+            OK
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="login-wrapper">
+      <div class="login-card">
+        <div class="logo-container">
+          <img src="assets/logo-ut.png" alt="Logo UT" style="width: 100px" />
+        </div>
+
+        <h2>Selamat Datang</h2>
+        <p>Silakan masuk ke akun SITTA Anda</p>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Masukkan email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Masukkan password"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn-block">Masuk</button>
+        </form>
+
+        <div class="login-footer">
+          <a href="#" id="btnLupaPassword">Lupa Password?</a> |
+          <a href="#" id="btnDaftar">Daftar Akun Baru</a>
+        </div>
+      </div>
+
+      <div id="myModal" class="modal">
+        <div class="modal-content">
+          <span class="close-btn">&times;</span>
+          <div id="modalBody">
+            <!-- Pesan akan muncul di sini secara dinamis -->
+          </div>
+          <div style="margin-top: 20px; text-align: right">
+            <button
+              class="btn-block"
+              id="modalOkBtn"
+              style="width: auto; padding: 8px 25px"
+            >
+              OK
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

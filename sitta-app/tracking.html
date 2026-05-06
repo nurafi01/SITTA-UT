@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav nav class="navbar">
+        <div class="logo">SITTA UT</div>
+        <ul>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+          <li><a href="tracking.html">Tracking Pengiriman</a></li>
+          <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn" id="dropLaporan"
+              >Laporan ▾</a
+            >
+            <div class="dropdown-content" id="myDropdown">
+              <a href="#">Monitoring Progress DO Bahan Ajar</a>
+              <a href="#">Rekap Bahan Ajar</a>
+            </div>
+          </li>
+          <li><a href="#">Histori Transaksi</a></li>
+          <li>
+            <a href="#" id="btnLogout" style="color: #ffcc00 !important"
+              >Logout</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="tracking-container">
+        <h2>Tracking Pengiriman Bahan Ajar</h2>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="noDO"
+            placeholder="Masukkan Nomor Delivery Order (Contoh: 2023001234)"
+          />
+          <button id="btnCari">Cari</button>
+        </div>
+
+        <div id="trackingResult" style="display: none; margin-top: 20px">
+          <div class="card-info">
+            <h3>Penerima: <span id="resNama"></span></h3>
+            <p>Status: <span id="resStatus" class="badge"></span></p>
+          </div>
+
+          <div class="detail-grid">
+            <p><strong>Ekspedisi:</strong> <span id="resEkspedisi"></span></p>
+            <p><strong>Tanggal Kirim:</strong> <span id="resTanggal"></span></p>
+            <p><strong>Jenis Paket:</strong> <span id="resPaket"></span></p>
+            <p>
+              <strong>Total Pembayaran:</strong> <span id="resTotal"></span>
+            </p>
+          </div>
+
+          <div class="timeline-wrapper">
+            <h4>Riwayat Perjalanan:</h4>
+            <ul id="timelineList" class="timeline"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modalBody">
+          <!-- Pesan akan muncul di sini secara dinamis -->
+        </div>
+        <div style="margin-top: 20px; text-align: right">
+          <button
+            class="btn-block"
+            id="modalOkBtn"
+            style="width: auto; padding: 8px 25px"
+          >
+            OK
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

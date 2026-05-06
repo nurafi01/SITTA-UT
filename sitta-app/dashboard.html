@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">SITTA UT</div>
+            <ul>
+                <!-- Menu Utama  -->
+                <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+                <li><a href="tracking.html">Tracking Pengiriman</a></li>
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropbtn" id="dropLaporan">Laporan ▾</a>
+                    <div class="dropdown-content" id="myDropdown">
+                        <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                        <a href="#">Rekap Bahan Ajar</a>
+                    </div>
+                </li>
+                <li><a href="#">Histori Transaksi Bahan Ajar</a></li>
+                <li><a href="#" id="btnLogout" style="color: #FFCC00 !important;">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="welcome-section">
+            <!-- Elemen untuk sapaan otomatis via JavaScript -->
+            <h1 id="greetingText">Memuat sapaan...</h1>
+            <p>Selamat datang di Dashboard Aplikasi SITTA Universitas Terbuka.</p>
+        </div>
+
+        <div class="dashboard-content">
+            <p>Silakan pilih menu di atas untuk mengelola data bahan ajar dan distribusi.</p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
